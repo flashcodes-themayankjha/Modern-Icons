@@ -1,0 +1,3 @@
+import type { SVGProps } from "react";
+const Facebook = (props: SVGProps<SVGSVGElement>) => <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" {...props}><circle cx={12} cy={12} r={10} fill="currentColor" /><path d="M12 0C6.477 0 2 4.477 2 10c0 5.29 3.844 9.69 8.89 10.39V13H7.5v-3h3.39V7.5c0-3.39 2.07-5.25 5.09-5.25 1.45 0 2.7.11 3.06.16v3.34h-2c-1.65 0-1.97.78-1.97 1.93V10h3.72l-.6 3.01h-3.12v7.39C18.156 19.69 22 15.29 22 10c0-5.523-4.477-10-10-10" /></svg>;
+export default Facebook;

@@ -1,0 +1,58 @@
+{
+  "name": "@mayankjha07/modern-icons",
+  "version": "0.0.1",
+  "description": "A modern icon pack for web and app development.",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "node scripts/build.js"
+  },
+  "keywords": [
+    "icons",
+    "svg",
+    "modern",
+    "web",
+    "app"
+  ],
+  "author": "Mayank Jha",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "react": {
+        "import": "./dist/react/js/icons/index.js",
+        "types": "./dist/react/ts/icons/index.d.ts"
+      },
+      "vue": {
+        "import": "./dist/vue/js/icons/index.js",
+        "types": "./dist/vue/ts/icons/index.d.ts"
+      },
+      "html": "./dist/html/icons/index.html"
+    },
+    "./social-icons": {
+      "react": {
+        "import": "./dist/react/js/social-icons/index.js",
+        "types": "./dist/react/ts/social-icons/index.d.ts"
+      },
+      "vue": {
+        "import": "./dist/vue/js/social-icons/index.js",
+        "types": "./dist/vue/ts/social-icons/index.d.ts"
+      },
+      "html": "./dist/html/social-icons/index.html"
+    },
+    "./system-design-icons": {
+      "react": {
+        "import": "./dist/react/js/system-design-icons/index.js",
+        "types": "./dist/react/ts/system-design-icons/index.d.ts"
+      },
+      "vue": {
+        "import": "./dist/vue/js/system-design-icons/index.js",
+        "types": "./dist/vue/ts/system-design-icons/index.d.ts"
+      },
+      "html": "./dist/html/system-design-icons/index.html"
+    }
+  },
+  "dependencies": {
+    "@svgr/core": "^8.1.0",
+    "@svgr/plugin-jsx": "^8.1.0",
+    "@svgr/plugin-svgo": "^8.1.0"
+  }
+}

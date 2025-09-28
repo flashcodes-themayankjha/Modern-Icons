@@ -1,0 +1,2 @@
+const Computer = props => <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" {...props}><path fill="currentColor" d="M0 0h24v24H0z" /><circle cx={20} cy={4} r={4} fill="#ff0" /><path d="M14 12.6c.772 0 1.4-.628 1.4-1.4v-7c0-.772-.628-1.4-1.4-1.4H2.8c-.772 0-1.4.628-1.4 1.4v7c0 .772.628 1.4 1.4 1.4H0V14h16.8v-1.4zM2.8 4.2H14v7H2.8z" /></svg>;
+export default Computer;
